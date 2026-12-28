@@ -15,21 +15,36 @@ description:
 
     The source is the CDC. This dataset is not produced or endorsed by the CDC.
 topics:
-  - 米国
-  - アメリカ
-  - 健康
-  - 糖尿病
-  - 肥満
-  - 高血圧
-  - 喫煙
-  - 健診
-  - 障害
-  - 孤独
-  - 郡
-  - United States
-  - public health
-  - chronic disease
-  - census tract
+  ja:
+    - 米国
+    - アメリカ
+    - 健康
+    - 糖尿病
+    - 肥満
+    - 高血圧
+    - 喫煙
+    - 健診
+    - 障害
+    - 孤独
+    - 郡
+    - United States
+    - public health
+    - chronic disease
+    - census tract
+  en:
+    - United States
+    - health
+    - diabetes
+    - obesity
+    - high blood pressure
+    - smoking
+    - health checkups
+    - disability
+    - loneliness
+    - counties
+    - public health
+    - chronic disease
+    - census tract
 synonyms:
   - PLACES
   - Local Data for Better Health
