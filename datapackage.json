@@ -1,0 +1,97 @@
+{
+  "name": "cdc",
+  "title": {
+    "ja": "米国の地域ごとの健康（CDC PLACES）",
+    "en": "Local health estimates for the United States (CDC PLACES)"
+  },
+  "description": {
+    "ja": "米国の地域ごとの健康の推計値です。糖尿病・肥満・高血圧などの病気、喫煙や運動不足、健診、障害、孤独や食料不安など 40 指標に当てはまる人の割合を、全国・郡・市や町・郵便番号区域・tract（約 4,000 人の区画）ごとに持ちます。電話調査と人口構成からモデルで推計した値で、地域ごとに数えた実数ではありません。\n\n出典は米国疾病予防管理センター（CDC）の PLACES（2025 年の公表分）です。推計値と信頼区間は公表された数値のままです。このデータセットは CDC が作成・承認したものではありません。",
+    "en": "Estimates of health for local areas of the United States, published by the Centers for Disease Control and Prevention (CDC). For 40 measures, including diabetes, obesity, high blood pressure, smoking, physical inactivity, checkups, disability, loneliness and food insecurity, the dataset has the percentage of adults for the nation, counties, places, ZIP Code Tabulation Areas and census tracts. It is the 2025 release of PLACES.\n\nThe values are modeled from a telephone survey (BRFSS) and population characteristics. They are not counts taken in each area. Estimates and 95% confidence intervals are the published values.\n\nThe source is the CDC. This dataset is not produced or endorsed by the CDC."
+  },
+  "topics": {
+    "ja": [
+      "米国",
+      "アメリカ",
+      "健康",
+      "糖尿病",
+      "肥満",
+      "高血圧",
+      "喫煙",
+      "健診",
+      "障害",
+      "孤独",
+      "郡",
+      "United States",
+      "public health",
+      "chronic disease",
+      "census tract"
+    ],
+    "en": [
+      "United States",
+      "health",
+      "diabetes",
+      "obesity",
+      "high blood pressure",
+      "smoking",
+      "health checkups",
+      "disability",
+      "loneliness",
+      "counties",
+      "public health",
+      "chronic disease",
+      "census tract"
+    ]
+  },
+  "synonyms": [
+    "PLACES",
+    "Local Data for Better Health",
+    "BRFSS",
+    "Centers for Disease Control and Prevention",
+    "米国疾病予防管理センター",
+    "FIPS",
+    "ZCTA"
+  ],
+  "language": "ja",
+  "spatial_coverage": [
+    "US"
+  ],
+  "temporal_coverage": {
+    "start": "2022-01-01",
+    "end": "2023-12-31"
+  },
+  "licenses": [
+    {
+      "id": "us-public-domain",
+      "title": "U.S. Public Domain",
+      "url": "https://data.cdc.gov/d/cwsq-ngmh",
+      "commercial_use": true,
+      "share_alike": false,
+      "attribution_required": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "places",
+      "title": "CDC: PLACES: Local Data for Better Health, 2025 release",
+      "url": "https://www.cdc.gov/places/"
+    }
+  ],
+  "contributors": [
+    {
+      "id": "cdc",
+      "title": "Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/",
+      "roles": [
+        "rightsHolder"
+      ]
+    }
+  ],
+  "update_frequency": "yearly",
+  "$schema": "https://fdl.queria.io/schemas/dataset/v1.json",
+  "fdl:id": "01a2d319-1f72-78d3-abfb-8e1f2de8ca5c",
+  "repository": "https://github.com/queria-io/dataset-cdc",
+  "fdl:dbt": {
+    "manifest": "target/manifest.json",
+    "sql": true
+  }
+}
